@@ -1,4 +1,5 @@
 # Physics-Guided Gaussian Process Surrogate Modeling for Cryogenic Dielectric Deep Trench Etching
+ [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yimingz96/AI4Semi-course-project/blob/main/notebooks/cryo_etch_surrogate.ipynb)
 
 **Course Project — AI for Semiconductors (Georgia Institute of Technology)**  
 **Author:** Yiming (`yimingz96`)
