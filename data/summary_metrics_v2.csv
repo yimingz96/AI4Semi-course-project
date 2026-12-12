@@ -1,0 +1,6 @@
+metric,R2_ID,MAE_ID_all,MAE_ID_nom
+final_depth,0.9955,0.0121,0.0116
+taper_angle_deg,0.8585,0.6585,0.3983
+bowing_ratio,0.9054,0.029,0.0143
+cd_bias_ratio,0.9711,0.0208,0.0157
+necking_ratio,0.9196,0.0246,0.0163

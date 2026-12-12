@@ -1,0 +1,5 @@
+case,T_sub_C,passivant_ratio,sticking_cryo,polymer_flux,regime,depth_um,AR,taper_deg,bowing_ratio,cd_bias_ratio,necking_ratio,runtime_s
+Cryo (-80 °C) Low Passivant,-80.0,0.486,0.436,48.8,Nominal,1.22,5.55,91.11,1.133,1.606,1.418,21.7
+Warm Cryo (-30 °C) Same Passivant,-30.0,0.486,0.27,30.2,Nominal,1.214,5.52,91.46,1.131,1.611,1.425,15.2
+Room Temp (+20 °C) Same Passivant,20.0,0.486,0.197,22.1,Nominal,1.212,5.51,91.28,1.115,1.588,1.425,14.8
+Room Temp (+20 °C) 2.21× Passivant,20.0,1.075,0.197,48.8,Nominal,1.229,5.59,91.2,1.119,1.593,1.423,15.0

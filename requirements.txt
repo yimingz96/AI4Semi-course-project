@@ -1,0 +1,8 @@
+viennaps==4.7.0
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+joblib
+gradio
